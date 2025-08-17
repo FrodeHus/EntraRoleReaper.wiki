@@ -1,4 +1,4 @@
-# ![logo](https://github.com/FrodeHus/EntraRoleReaper/web/public/entrarolereaper_logo.png) Entra Role Reaper
+# ![logo](https://github.com/FrodeHus/EntraRoleReaper/blob/main/web/public/entrarolereaper_logo.png) Entra Role Reaper
 
 Full-stack app to perform access reviews of Entra ID users.
 
