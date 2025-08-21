@@ -23,3 +23,17 @@ Microsoft Graph delegated scopes (admin consent):
 - RoleAssignmentSchedule.Read.Directory (required to read PIM active assignments)
 
 Note on PIM: To include Microsoft Entra PIM information in reviews (eligible and active PIM assignments), the API needs the schedule read scopes above. Without them, the app still works but won’t display PIM labels or eligibility.
+
+## Docker
+
+1. Create a `.env` file in the same directory as `docker-compose.yml`
+```
+AZUREAD_TENANT_ID=<insert your tenant id here>
+AZUREAD_CLIENT_ID=<insert your client id here>
+AZUREAD_CLIENT_SECRET=<insert your client secret here>
+AZUREAD_AUDIENCE=<insert `api://<fqdn>/entra-role-reaper` here>
+AZUREAD_DOMAIN=<insert your domain name here>
+# Web (SPA) MSAL settings
+VITE_API_SCOPE=<insert `api://<fqdn>/entra-role-reaper/access_as_user` here>
+```
+2. Run `docker compose up --build`
