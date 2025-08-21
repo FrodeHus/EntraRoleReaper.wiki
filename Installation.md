@@ -4,10 +4,10 @@
 
 Navigate to Entra ID app registration and create new.
 
-Redirect URI (Web): http://localhost:5099/signin-oidc or your FQDN:port
-Redirect URI (Single Page Application): http://localhost:5173/ or your FQDN:port
-Expose an API: api://<fqdn>/entra-role-reaper with scope access_as_user
-Client secret: create and store securely
+**Redirect URI (Web):** http://localhost:5099/signin-oidc or your FQDN:port  
+**Redirect URI (Single Page Application):** http://localhost:5173/ or your FQDN:port  
+**Expose an API:** api://<fqdn>/entra-role-reaper with scope access_as_user  
+**Client secret:** create and store securely
 
 Grant admin consent to API permissions required by the API to call Microsoft Graph on-behalf-of the user:
 
