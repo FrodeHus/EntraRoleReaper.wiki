@@ -1,6 +1,6 @@
 # Mapping
 
-The core of the review process is the mapping of resource actions to activities. This mapping is used to determine which role is most suitable to perform the activities associated with a user (see [Review Process](Review.md)).
+The core of the review process is the mapping of resource actions to activities. This mapping is used to determine which role is most suitable to perform the activities associated with a user (see [Review Process](/Review#reaper-algorithm)).
 
 The better the mapping, the more accurate the review process will be.
 
