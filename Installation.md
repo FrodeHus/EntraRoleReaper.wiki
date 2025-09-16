@@ -24,6 +24,7 @@ Microsoft Graph **delegated** scopes (admin consent):
 
 Optional:
 - RoleAssignmentSchedule.ReadWrite.Directory (used by in-app PIM role activation)
+- RoleManagement.ReadWrite.Directory (used for custom role creator functionality)
 
 Note on PIM: To include Microsoft Entra PIM information in reviews (eligible and active PIM assignments), the API needs the schedule read scopes above. Without them, the app still works but won’t display PIM labels or eligibility.
 
